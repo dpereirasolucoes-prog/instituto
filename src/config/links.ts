@@ -5,9 +5,9 @@
 
 export const SITE_CONFIG = {
   // Links de plataformas externas do Instituto Conexões Humanas
-  serenaUrl: 'https://serena-instituto.ai.studio/',
-  auroraUrl: 'https://aurora-instituto.ai.studio/',
-  despertaUrl: 'https://aurora-instituto.ai.studio/', // mantido para compatibilidade reversa
+  serenaUrl: '/serena',
+  auroraUrl: '/aurora',
+  despertaUrl: '/aurora', // mantido para compatibilidade reversa
 
   // Contato e WhatsApp
   whatsappNumber: '5512991563511',
