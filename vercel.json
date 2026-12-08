@@ -1,5 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/serena",
+      "destination": "/serena/",
+      "permanent": false
+    },
+    {
+      "source": "/aurora",
+      "destination": "/aurora/",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/serena",
