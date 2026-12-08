@@ -18,11 +18,19 @@
       "destination": "https://serena-six-sigma.vercel.app/"
     },
     {
+      "source": "/serena/",
+      "destination": "https://serena-six-sigma.vercel.app/"
+    },
+    {
       "source": "/serena/:path*",
       "destination": "https://serena-six-sigma.vercel.app/:path*"
     },
     {
       "source": "/aurora",
+      "destination": "https://aurora-nine-gilt.vercel.app/"
+    },
+    {
+      "source": "/aurora/",
       "destination": "https://aurora-nine-gilt.vercel.app/"
     },
     {
