@@ -53,7 +53,7 @@ export default function App() {
     if (path !== currentPath) {
       window.history.pushState({}, '', path);
       setCurrentPath(path);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (path.includes('#')) { const id = path.split('#')[1]; const go = () => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }); requestAnimationFrame(() => { go(); setTimeout(go, 150); }); } else { window.scrollTo({ top: 0, behavior: 'smooth' }); }
     }
   };
 
