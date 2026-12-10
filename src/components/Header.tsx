@@ -17,7 +17,7 @@ export function Header({ currentPath, onNavigate }: HeaderProps) {
   };
 
   const isHomeActive = currentPath === '/' || currentPath === '';
-  const isCorpActive = currentPath === '/programa-corporativo';
+  const isCorpActive = currentPath === '/#servicos';
 
   return (
     <header className="sticky top-0 z-30 border-b border-border/60 bg-background/80 backdrop-blur">
@@ -50,8 +50,8 @@ export function Header({ currentPath, onNavigate }: HeaderProps) {
             Instituto
           </a>
           <a
-            href="/programa-corporativo"
-            onClick={(e) => handleNavClick(e, '/programa-corporativo')}
+            href="/#servicos"
+            onClick={(e) => handleNavClick(e, '/#servicos')}
             className={`transition hover:text-primary ${
               isCorpActive ? 'font-medium text-primary' : ''
             }`}
@@ -114,8 +114,8 @@ export function Header({ currentPath, onNavigate }: HeaderProps) {
               Instituto
             </a>
             <a
-              href="/programa-corporativo"
-              onClick={(e) => handleNavClick(e, '/programa-corporativo')}
+              href="/#servicos"
+              onClick={(e) => handleNavClick(e, '/#servicos')}
               className={`rounded-lg px-3 py-2 transition ${
                 isCorpActive
                   ? 'bg-secondary font-medium text-primary'
